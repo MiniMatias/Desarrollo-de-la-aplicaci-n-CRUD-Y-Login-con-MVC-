@@ -77,8 +77,11 @@ El proyecto está dividido en **4 clases**, cada una en su propio archivo:
 ```
                                        |
 | `UserModel`:Modelo ( Datos de usuarios y operaciones CRUD )
+
 | `AuthModel`:Modelo ( Sesión activa y validación de credenciales )
+
 | `AppView`:Vista ( Generación del HTML (nunca toca datos directamente) )
+
 | `AppController`:Controlador ( Conecta modelos con la vista y maneja todos los eventos )
 
 ---
